@@ -1,0 +1,62 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.jsonl
+
+# Virtual environments
+*venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.development
+.env.staging
+.env.production
+
+# Tool caches
+**/.pytest_cache/
+**/.pytest_tmp/
+**/.ruff_cache/
+.mypy_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Misc
+*.ipynb
+*.zip
+qdrant/
+scripts/find_usable_arabic_voices.py
+scripts/test_voice.py
+
+# Generated result files
+results/*
+!results/eval_report.txt
+
+# MVP runtime artifacts
+data/
+output/
+/vision_agent_project/output
+
+
+# RAG local artifacts
+.chroma/
+.chroma_test/
+chroma/
+chroma-data/
+temp_docs/
+models/
+.cache/
+
+# Local vector DB files
+*.sqlite3
+*.sqlite
+*.db
